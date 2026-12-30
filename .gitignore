@@ -12,3 +12,4 @@ server/state/
 .env
 wireguard/wg0.conf
 .coverage
+/docs/progress/

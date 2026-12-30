@@ -112,3 +112,9 @@ web/auth.py              optional signed-cookie gate (HERMES_PASSWORD); UI-only,
 - **Touching the spa from outside the supervisor.** Never construct an `IntexSpaClient` directly in a route or test against the real device — use `tests/fake_spa.py` for end-to-end tests.
 - **Background work that can block startup.** Weather warmup is fired with `asyncio.create_task` in `lifespan` precisely because the network can be slow/down. New startup work follows the same pattern.
 - **Hand-rolling timestamps in the UI.** All temp samples and forecasts are epoch seconds; the templates do the formatting.
+
+<!-- trunk:begin -->
+## trunk workflow
+
+This repository is a **trunk** repository: no pull requests, no `@codex review`, no push to `main` by hand. A finished change goes through the local gate (`trunk gate ci`, `trunk gate codescene`, a review, a change record in `docs/changes/`) and lands with `trunk land`; anything that needs a go from Nathan is pushed as `hold/<slug>` only. Read `~/Workspace/SXN-Labs/trunk/docs/AGENTS.md` (or run `trunk help agents`) for the full sequence, the `--json` contract and the exit codes; `docs/progress/` is generated, never edit it.
+<!-- trunk:end -->

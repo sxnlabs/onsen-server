@@ -1,0 +1,10 @@
+#!/bin/bash
+# The trunk gate (`trunk gate ci`) runs this in the VM `ci` of the Mac server, with uv and the Python of
+# .python-version: the locked environment, the offline suite (tests/fake_spa.py, never the real spa),
+# then the protocol self-test of probe.py.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+uv sync --frozen --extra dev
+uv run --frozen pytest -q
+python3 probe.py --selftest
