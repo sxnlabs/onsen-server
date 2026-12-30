@@ -129,6 +129,8 @@ web/auth.py              optional signed-cookie gate (HERMES_PASSWORD); UI-only,
 - Report P1 only for a blocking issue with severe impact and demonstrated reachability or exploitability. Prefer a few well-evidenced findings over an open-ended architecture audit.
 <!-- codex-review-kiss-yagni:end -->
 
+PR history in `docs/history/pulls/` (GitHub pull requests imported on 2026-12-30).
+
 <!-- trunk:begin -->
 ## trunk workflow
 
